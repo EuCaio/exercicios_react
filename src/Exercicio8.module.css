@@ -1,0 +1,22 @@
+.container {
+    background-color: #f0f8ff;
+    border: 2px dashed #4682b4;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+.title {
+    color: #2e8b57;
+    font-family: 'Arial', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-style: italic;
+    color: #555;
+    font-size: 1.1em;
+}
